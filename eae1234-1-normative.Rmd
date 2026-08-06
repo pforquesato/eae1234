@@ -177,6 +177,25 @@ Brazil is more unequal than any other large economy (5th largest of the world/UN
 ---
 class: middle
 
+```{r, echo=FALSE, out.width = '85%', fig.align="center"}
+knitr::include_graphics("figs/eae1234-1-21.png")
+```
+
+Starting from a Gini coefficient of 0.61 in 1996, inequality has decreased steadily since then, to about 10 p.p. lower nowadays &mdash; but this change is mostly a redistribution outside of the top 1%, whose influence hasn't decreased `r Citep(myBib, "hecksher2025pobreza")`
+
+
+---
+class: middle
+
+```{r, echo=FALSE, out.width = '90%', fig.align="center"}
+knitr::include_graphics("figs/eae1234-1-22.png")
+```
+
+The Palma ratio, top 10/bottom 40, also decreased from 6.4 times larger (while being 4x less people) in 1995 to "only" 3.5 times more 30 years later `r Citep(myBib, "hecksher2025pobreza")`
+
+---
+class: middle
+
 ```{r, echo=FALSE, out.width = '70%', fig.align="center"}
 knitr::include_graphics("figs/eae0310-1-16.jpg")
 ```
@@ -678,16 +697,6 @@ knitr::include_graphics("figs/eae1234-1-10.png")
 While for the Estratégia Saúde da Família, almost all of the willingness to pay is due to the *value of a statistical life* (lower mortality), but which is very sizable, generating a MVPF of 3.76
 
 ---
-class: middle
-## Kaldor-Hicks criterion
-
-Generally, public policies will have *winners and losers*: in theory, if the net benefit is positive, winners could reward the losers &mdash; this is the idea behind the **Kaldor-Hicks criterion**:  a policy is desirable if winners could *hypothetically* reward losers, and cost-benefit analysis finds such policies
-
-`r Citep(myBib, "sen1999ethics", after=", p.33")`: the criterion is either *unconvincing* (if there is no reward) or *redundant* (if there is a reward, since it is simply a *Pareto improvement*)
-
-Another problem is that it also suffers from the **2nd FTWE fallacy**: without *lump-sum transfers*, rewarding losers (usually) involves deadweight loss!
-
----
 class:middle
 # References
 <small>
@@ -733,3 +742,13 @@ PrintBibliography(myBib, start=11)
 <!-- ``` -->
 
 <!-- The most important words in economics studies for undergraduate students around the world &mdash; almost all of the main ones are studied in this course  -->
+
+<!-- --- -->
+<!-- class: middle -->
+<!-- ## Kaldor-Hicks criterion -->
+
+<!-- Generally, public policies will have *winners and losers*: in theory, if the net benefit is positive, winners could reward the losers &mdash; this is the idea behind the **Kaldor-Hicks criterion**:  a policy is desirable if winners could *hypothetically* reward losers, and cost-benefit analysis finds such policies -->
+
+<!-- `r Citep(myBib, "sen1999ethics", after=", p.33")`: the criterion is either *unconvincing* (if there is no reward) or *redundant* (if there is a reward, since it is simply a *Pareto improvement*) -->
+
+<!-- Another problem is that it also suffers from the **2nd FTWE fallacy**: without *lump-sum transfers*, rewarding losers (usually) involves deadweight loss! -->

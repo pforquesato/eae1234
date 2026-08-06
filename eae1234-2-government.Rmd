@@ -58,21 +58,11 @@ A *market failure* is any kind of "wedge" between individual and social cost/ben
 
 For example, when the production process of a firm reduces the welfare of others (pollution) and does not compensate them for it, it is generating **negative externalities** in production
 
-
----
-class: middle
-
-```{r, echo=FALSE, out.width = '60%'}
-knitr::include_graphics("figs/eae0310-2-1.png")
-```
-
-Negative externalities make the marginal private cost be less than the marginal social cost, leading to overproduction and deadweight loss &mdash;  the market equilibrium is not **Pareto efficient** `r Citep(myBib, "gruber")`
-
 ---
 class: middle
 ## Externalities and the Coase theorem
 
-Externalities are a problem of *incomplete markets*: if we could **internalize** the external effect by creating a market for it, we would solve the problem &mdash; or how Roger Myerson (Nobel '07) put it, while in a talk in USP, "externality is using something and not paying for it"
+Externalities are a problem of *incomplete markets*: if we could **internalize** the external effect by creating a market for it, we would solve the problem
 
 This is the principle behind **Coase Theorem**: if *property rights* are well-defined and there are no **transaction costs**, the market can solve the externality by itself
 
@@ -87,18 +77,6 @@ It is difficult to determine precisely who is generating the externality (does a
 **Holdout problem:** if many individuals own the property right, each one of them has the power over the others to block the deal &mdash; the last seller can charge the full value of the property right
 
 If many individuals are on the side *without* the property right,  then the Coase bargain becomes a problem of private contribution to a public good, generating a **free rider** effect
-
-
----
-class: middle
-## Governmental solutions
-
-How should the government intervene to solve externalities?
-
-One possible way is to intervene in the price mechanism in a manner to match the decision maker's *private* MC with the *social* MC (**Pigovian tax**) &mdash; or analogously, subsidize activities that generate positive externalities
-
-Another alternative is for the government to directly regulate the amount of production that generates externalities (**quotas**) &mdash; economists tend to prefer the 1st solution, because it is a "lighter" interference in the market mechanism
-
 
 
 ---
