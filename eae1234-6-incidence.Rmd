@@ -299,6 +299,39 @@ The deadweight loss comes from **the change of relative prices**: universal tran
 
 ---
 class: middle
+## Price theory
+
+Let the **expenditure function** $e(p,\bar{u})$ be the minimum income that allows the consumer utility $\bar{u}$ at prices $p$
+
+Then the **equivalent variation** is:
+
+$$EV = e(p_0 + dt, \bar{u}_1) - e(p_0, \bar{u}_1) = Y - e(p_0, \bar{u}_1) > 0$$
+
+Since the **excess burden** is $EB = EV - R(dt)$, where $R$ is the government revenue, note that the EB of a lump-sum transfer $T$ is:
+
+$$EB = EV - R(T) = \left[ Y - e\left(p_0, v(p_0, Y - T)\right) \right] - R(T)$$
+$$ = \left[ Y - (Y - T) \right] - T = T - T = 0$$
+
+---
+class: middle
+
+```{r, echo=FALSE, out.width = '90%'}
+knitr::include_graphics("figs/eae0310-10-6.png")
+```
+
+What matters for deadweight loss is the substitution effect, so the EB is calculated as the area under the *compensated (Hicksian) demand* &mdash; which can be shown by a simple application of the *Shephard's Lemma* &mdash; also, since the Hicksian demand is always negatively inclined, the EB is always positive
+
+---
+class: middle
+
+```{r, echo=FALSE, out.width = '90%'}
+knitr::include_graphics("figs/Gemini_consumer - 7b2.jpg")
+```
+
+The *equivalent variation* moves the budget constraint at original prices to the new indifference curve (it has the "equivalent" effect as the tax change) &mdash; but since the consumer *runs away from the tax* from x to y, the government's revenue is not enough! That is the source of the excess burden
+
+---
+class: middle
 ## Behavioral effects
 
 In the end, economic inefficiency comes from the fact that there are relevant economic objects that the government cannot observe and tax: it is an **informational failure**
