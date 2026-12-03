@@ -2,7 +2,7 @@
 title: "EAE-1234: PUBLIC FINANCE"
 author: "Pedro Forquesato<br/>http://www.pedroforquesato.com<br/>Office 217/FEA2 - pforquesato@usp.br"
 institute: "School of Economics, Business and Accounting<br/>University of São Paulo"
-date: "Topic 1: Normative Economics<br/>2026/2"
+date: "Topic 1: Normative Economics<br/>2027/2"
 output:
   xaringan::moon_reader:
     lib_dir: libs
@@ -24,7 +24,7 @@ BibOptions(check.entries = FALSE,
            dashed = FALSE)
 myBib <- ReadBib("./esp_bib.bib", check = FALSE)
 
-#devtools::install_github("hadley/emo")
+# devtools::install_github("hadley/emo")
 ```
 
 # Introduction
@@ -73,10 +73,10 @@ class: middle
 
 Governments intervene in the *"free markets"* in a variety of ways in modern economies:
 
-1. Regulating activities and whole sectors (**regulation/IO**)
+1. Regulating activities and whole sectors (*regulation/IO*)
 2. Acting directly to provide public goods or correct externalities
 3. Governments distribute income from some agents to others, affecting the *inequality* of resources in the economy
-4. Policy of business cycles and public debt (**macroeconomics**)
+4. Enact fiscal policy to smooth business cycles and control public debt (*macroeconomics*, which I cover in my **macroeconomics of fiscal policy** elective)
 
 
 ---

@@ -375,36 +375,6 @@ knitr::include_graphics("figs/despesa_pessoal.png")
 
 In fact nowadays 40% of Brazilian federal government expenses are with public workers' wages and benefits, the lowest level in the last two decades [[Observatório de Política Fiscal do IBRE]](https://observatorio-politica-fiscal.ibre.fgv.br/politica-economica/outros/mudanca-das-metas-e-o-desafio-da-sustentabilidade-fiscal-brasileira)
 
-
----
-class: middle
-
-```{r, echo=FALSE, out.width = '90%', fig.align="center"}
-knitr::include_graphics("figs/eae1234-1-12.png")
-```
-
-Since 2014, public debt has been steadily increasing, going from about 55% of GDP in 2014 to almost 90% in 2020 (with extraordinary expenses dueto covid) and 80% today [[BACEN]](https://www3.bcb.gov.br/sgspub/)
-
----
-class: middle
-
-```{r, echo=FALSE, out.width = '80%', fig.align="center"}
-knitr::include_graphics("figs/resultado.png")
-```
-
-During the 2000s Brazil kept a constant primary budget surplus (in red) and had a high growth rate, which allowed the debt to increase in a slower rate than GDP growth, lowering public debt &mdash; since 2013, constant (albeit small) primary deficits and a large cost of public debt, as we saw led to significant nominal deficits (in blue), quickly increasing public debt  [[Ipeadata]](https://www.ipeadata.gov.br)
-
-
----
-class: middle
-
-```{r, echo=FALSE, out.width = '90%', fig.align="center"}
-knitr::include_graphics("figs/eae1234-1-13.png")
-```
-
-The fact that fiscal deficits depend a lot on the volatility of government revenues to business cycles and commodity prices led to the creation of **structural budget surplus** definitions, removing the effect of these circunstances [[Boletim RFE - SPE]](https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2024/boletim-rfe-2024-2023-_final_2024.pdf)
-
-
 ---
 class: inverse, middle, center
 
