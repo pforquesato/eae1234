@@ -22,7 +22,7 @@ class: center, middle, inverse, title-slide
 ### School of Economics, Business and Accounting<br/>University of São Paulo
 ]
 .date[
-### Topic 6: Tax incidence and deadweight loss<br/>2026/2
+### Topic 3: Tax incidence and deadweight loss<br/>2027/1
 ]
 
 ---
@@ -45,21 +45,21 @@ Therefore, even if a payroll tax is paid by the company, if it reduces the deman
 
 ---
 class: middle
-## Incidence
+## Statutory and economic incidence
 
-The first rule of incidence is that *under the micro assumptions*, **statutory incidence** does not matter for the **economic incidence** of taxes
+The first rule of incidence is that *under standard microeconomic assumptions*, **statutory incidence** does not matter for the **economic incidence** of taxes
 
-If who disburses money is the consumer, the firm, or the worker, it should not matter how the market price adjusts to the tax, since it does not affect economic incentives &amp;mdash; and these depend only on net and gross prices
+Whether the tax is formally paid by the consumer, firm, or worker should not change how the market price adjusts to the tax, since it does not affect the economic incentives of market participants, which depend only on net and gross prices
 
-But [SMT12] show that in Greece, changes in the payroll tax affect only those who actually pay for it (that is, the economic incidence equals the statutory incidence) &amp;mdash; there is another example further on in which this rule fails
+But Saez, Matsaganis, and Tsakloglou [SMT12], for example, show that in Greece, changes in the payroll tax affect only those who actually pay for it (that is, the economic incidence equals the statutory incidence)
 
 ---
 class: middle
-## Incidence
+## Tax shifting
 
-Important, but sometimes overlooked, is that **tax shifting takes place through the market** &amp;mdash; it is not (in competitive markets) an intentional decision by agents to shift the tax elsewhere, but the effects of market changes in the supply and demand curves
+An important, and sometimes overlooked, point is that **tax shifting takes place through the market** &amp;mdash; it is not (in competitive markets) an intentional decision by agents to shift the tax elsewhere, but the effects of market changes in supply and demand
 
-If the price (net of the tax) does not change with the tax introduction, then the real incidence is equal to the formal incidence
+If the price (net of the tax) does not change with the tax introduction, then the economic incidence is equal to the statutory incidence
 
 When we analyze not only consumers and producers of a specific good, but also other *substitute and complementary goods* and *factors of production*, we do a **general equilibrium incidence analysis**
 
@@ -67,9 +67,9 @@ When we analyze not only consumers and producers of a specific good, but also ot
 class: middle
 ## Partial equilibrium incidence
 
-Even so, we will focus on the *partial equilibrium incidence*, because it is more intuitive and it generally provides us a good approximation
+Even so, we will focus on the *partial equilibrium incidence*, because it is more intuitive and it provides a good approximation
 
-Consider an initial tax situation `\(t = 0\)`, and add a fixed (infinitesimal) tax to be paid by the consumer `\(dt\)` &amp;mdash; if before the equilibrium condition was `\(S(p) = D(p)\)`, now we add a **tax wedge** to the market
+Starting from no tax (`\(t = 0\)`), introduce a small (infinitesimal) unit tax `\(dt\)` paid by the consumer &amp;mdash; if before the equilibrium condition was `\(S(p) = D(p)\)`, now we add a **tax wedge** to the market
 
 The market is still in equilibrium! But in the equilibrium with taxes, supply `\(S\)` equals demand `\(D\)` *with different prices*: the condition now becomes: `$$S(p^p) = D(p^c) = D(p^p + dt)$$` 
 
@@ -78,7 +78,7 @@ class: middle
 
 &lt;img src="figs/eae0310-9-15.png" alt="" width="90%" style="display: block; margin: auto;" /&gt;
 
-A tax that burdens the consumer (in the labor market, the firm, panel b) shifts the demand curve down, as now the good is 1$ "less desirable" &amp;mdash; if it burdens the supplier (in labor market, the worker, panel a), the tax shifts the supply curve up, since now the marginal cost is $1 higher
+A tax that is levied on the consumer (in the labor market, the firm, panel b) shifts the demand curve down, as now the good is $1 "less desirable" &amp;mdash; if it is levied on the supplier (in the labor market, the worker, panel a), the tax shifts the supply curve up, since now the marginal cost is $1 higher
 
 ---
 class: middle
@@ -92,39 +92,40 @@ class: middle
 
 &lt;img src="figs/eae0310-9-2.png" alt="" width="85%" style="display: block; margin: auto;" /&gt;
 
-On the other hand, the tax creates a **tax wedge**: now `\(p^c = p^p + dt &gt; p^p\)`  (Saez) 
+Now, the tax creates a **tax wedge**: `\(p^c = p^p + dt &gt; p^p\)`  (Saez) 
 
 ---
 class: middle
 
 &lt;img src="figs/eae0310-9-3.png" alt="" width="85%" style="display: block; margin: auto;" /&gt;
 
-The reduction in consumption makes firms operate in regions with lower MC, and eventually the price of the producer drops in response (Saez) 
+The reduction in consumption makes firms operate in regions with lower marginal cost, and eventually the producer price drops in response (Saez) 
 
 ---
 class: middle
-## Partial equilibrium incidence
+## Incidence formula
 
-The market equilibrium condition is `\(S(p^p) = D(p^p + dt)\)`. Differentiating both sides in relation to `\(t\)`:
+The market equilibrium condition is `\(S(p^p) = D(p^p + dt)\)`. Differentiating both sides with respect to `\(t\)`:
 
 `$$S^{\prime}(p^p)\frac{dp^p}{dt} = D^{\prime}(p^p + dt)\left(1 + \frac{dp^p}{dt}\right)$$`
 
 `$$\Rightarrow \frac{dp^p}{dt} \left[ S^{\prime}(p^p) - D^{\prime}(p^p + dt)  \right] = D^{\prime}(p^p + dt)$$`
 `$$\therefore \ \frac{dp^p}{dt} = \frac{D^{\prime}(p^p + dt)}{S^{\prime}(p^p) - D^{\prime}(p^p + dt)}$$`
+
 ---
 class: middle
-## Partial equilibrium incidence
+## Sufficient statistics
 
-Elasticities are very useful in public sector economics because they are usually *sufficient statistics* for the behavior of producers and consumers (in competitive markets)
+Elasticities are very important in public finance because they are frequently *sufficient statistics* for the behavior of producers and consumers
 
-Defining `\(p^c = p^p + dt\)`, remember that `\(\epsilon_S = \frac{p^p}{S(p^p)} S^{\prime}(p^p)\)` and: `$$\epsilon_D = \frac{p^c}{D(p^c)} D^{\prime}(p^c) = \frac{p^p + dt}{D(p^p + dt)} D^{\prime}(p^p + dt)$$`
+Defining `\(p^c = p^p + dt\)`, remember that `\(\epsilon_S = \frac{p^p}{S(p^p)} S^{\prime}(p^p) \geq 0\)` and: `$$\epsilon_D = \frac{p^c}{D(p^c)} D^{\prime}(p^c) = \frac{p^p + dt}{D(p^p + dt)} D^{\prime}(p^p + dt) \leq 0$$`
 
-As `\(dt\)` is small, we can multiply the top and bottom numbers by `\(p/Q\)`: 
+As `\(dt\)` is small, we can multiply the numerator and denominator by `\(p/Q\)`: 
 `$$\frac{dp^p}{dt} = \frac{D^{\prime}(p^p + dt) p/D(p)}{S^{\prime}(p^p)p/S(p) - D^{\prime}(p^p + dt)p/D(p)} = \frac{\epsilon_D}{\epsilon_S - \epsilon_D}$$`
 
 ---
 class: middle
-## Partial equilibrium incidence
+## Incidence rule
 
 Note that given `\(\frac{dp^p}{dt} = \frac{\epsilon_D}{\epsilon_S - \epsilon_D}\)` and `\(p^c = p^p + dt\)`, we have: `$$-1 \leq \frac{dp^p}{dt} \leq 0 \text{ and  } \frac{dp^c}{dt} = \frac{d(p^p + dt)}{dt} = 1 + \frac{dp^p}{dt} \in [0, 1]$$`
 
@@ -132,7 +133,7 @@ Consumers bear the full incidence of the tax when `\(dp^p/dt = 0\)`, and therefo
 
 Producers bear all the incidence of the tax when `\(dp^p/dt = -1\)`,  that is, if `\(\epsilon_D = - \infty\)` or `\(\epsilon_S = 0\)`
 
-General rule: **the more inelastic side of the market bears most of the taxes**
+General rule: **the more inelastic side of the market bears more of the tax**
 
 ---
 class: middle
@@ -142,14 +143,14 @@ The change in the price to the consumer caused by the tax is called tax **pass-t
 
 It is believed that in the long run most industries operate at constant marginal costs (due to constant returns to scale): an (almost) infinitely elastic supply curve
 
-It implies a **pass-through** rate of `\(\approx 1\)`: consumption taxes would be borne almost entirely by consumers &amp;mdash; empirical evidence is consistent with pass-throughs between 0.8-1.0 for most taxes on consumer goods
+It implies a **pass-through** rate of `\(\approx 1\)`: consumption taxes would be borne almost entirely by consumers &amp;mdash; empirical evidence is consistent with pass-throughs between 0.8 and 1.0 for most taxes on consumer goods
 
 ---
 class: middle
 
 &lt;img src="figs/eae0310-9-4.png" alt="" width="50%" /&gt;&lt;img src="figs/eae0310-9-4b.png" alt="" width="50%" /&gt;
 
-When demand is infinitely inelastic, the pass-through rate `\(dp^c/dt\)` is 1 (**full shifting**). When it is infinitely elastic, the incidence is all on the producer [Gru16] 
+When demand is perfectly inelastic, the pass-through rate `\(dp^c/dt\)` is 1 (*full pass-through*). When it is infinitely elastic, the incidence is all on the producer [Gru16] 
 
 ---
 class: middle
@@ -162,11 +163,11 @@ And the opposite occurs with the supply curve: the more elastic, the greater the
 class: middle
 ## Incidence on competitive markets 
 
-*In competitive markets* we can approximate incidence by ignoring the **excess burden** (it is in *second order*) when calculating the welfare cost for consumers and producers
+*In competitive markets* we can approximate incidence by ignoring the **excess burden** (it is *second-order*) when calculating the welfare cost for consumers and producers
 
-Although important (and the topic of next week), the excess burden is relatively small: Harberger (1959) estimated the deadweight loss of corporate taxation at ~8% of revenue; estimates for indirect taxes are similar (3-5%)
+Although important, the excess burden is relatively small: Harberger (1959) estimated the deadweight loss of corporate taxation at ~8% of revenue; estimates for indirect taxes are similar (3&amp;ndash;5%)
 
-Thus, the loss of consumer surplus becomes `\(\rho dt \cdot Q\)` (which `\(\rho\)` is the **pass-through**) and the loss from the producer `\((1 - \rho)dt \cdot Q\)` &amp;mdash; both add up to (approximately) the government revenue `\(R(dt) = Qdt\)`
+Thus, the loss of consumer surplus becomes `\(\rho dt \cdot Q\)` (where `\(\rho\)` is the **pass-through rate**) and the loss from the producer `\((1 - \rho)dt \cdot Q\)` &amp;mdash; both add up to (approximately) the government revenue `\(R(dt) = Qdt\)`
 
 
 ---
@@ -174,55 +175,67 @@ class: middle
 
 &lt;img src="figs/eae1234-6-1.jpg" alt="" width="85%" style="display: block; margin: auto;" /&gt;
 
-On the other hand, in non-competitive markets the tax can be amplified by the firm's **mark-up**, leading to pass-throughs *higher than one* [Fla+25] 
+On the other hand, in non-competitive markets the tax can be amplified by the firm's **mark-up**, leading to pass-through rates *greater than one* [Fla+25] 
 
 ---
 class: middle
-## General equilibrium incidence
+## Monopoly incidence
 
-If the partial equilibrium analysis gives us a good intuition for tax incidence, it can be misleading if we do not consider the *general equilibrium effects* of taxation
+An important characteristic of incidence in non-competitive markets is that *the pass-through can be greater than one*
 
-A tax on beer sales affects the prices not only of beer, but also of substitute alcoholic drinks and input materials, as well as also burdens the capital and labor employed in the sector
+In monopoly, see that `\(MR = p + \frac{dp}{dQ} \cdot Q = p \left(1 + \frac{d p}{dQ } \frac{Q}{p} \right)\)`, when we add a tax `\(dt\)` we have:
+
+`$$MR = p \left( 1 + \frac{1}{\epsilon_D}\right) = MC + dt \Rightarrow p = \frac{MC + dt}{\left( 1 + \frac{1}{\epsilon_D}\right)}$$`
+The tax represents an increase in marginal cost, which is strengthened by the monopoly **mark-up**: if `\(\epsilon_D = -2\)` is constant, `\(p\)` increases by `\(2dt\)`
+
+
+---
+class: middle
+## General equilibrium
+
+While the partial equilibrium analysis gives us a good intuition for tax incidence, it can be misleading if we do not consider the *general equilibrium effects* of taxation
+
+A tax on beer sales affects the prices not only of beer, but also of substitute alcoholic drinks and input materials, and burdens capital and labor employed in the sector
  
-Imagine a municipal tax on restaurants: if the demand is infinitely elastic, restaurants pay all the tax &amp;mdash; but restaurants cannot pay taxes, *only people pay taxes!*
+Imagine a municipal tax on restaurants: if demand is perfectly elastic, restaurants bear the entire tax &amp;mdash; but restaurants cannot pay taxes, *only people pay taxes!*
 
 ---
 class: middle
-## General equilibrium incidence
+## Factor incidence
 
 When we say that "restaurants bear the tax", in reality, we mean that *the factors of production* employed in production by restaurants bear the taxes
 
-If the labor supply for restaurants is infinitely elastic and short-term capital infinitely inelastic (since invested capital is not convertible), then the incidence is all on restaurant owners
+If the labor supply for restaurants is infinitely elastic and short-run capital is perfectly inelastic (since invested capital is not convertible), then the incidence is all on restaurant owners
 
-If we have several goods, the incidence will also depend on how *intensive* each factor is used in the production of the taxed goods (in relation to others)
+If we have several goods, the incidence will also depend on how *intensively* each factor is used in the production of the taxed goods (relative to other sectors)
 
 ---
 class: middle
 
 &lt;img src="figs/eae0310-9-7.png" alt="" width="50%" style="display: block; margin: auto;" /&gt;
 
-[BC19] analyzes the effect of a VAT cut in France of 14 p.p., finding a **pass-through** rate of 9,7%, which is the opposite of what we would expect given the argument that the incidence of consumer taxes is almost entirely on the consumer &amp;mdash; there is evidence of *asymmetric incidence* of tax increases and decreases, at least in the short/medium term
+Benzarti and Carloni [BC19] analyze the effect of a 14 p.p. VAT cut in France, finding a *pass-through rate* of 9.7%, which is the opposite of what we would expect given the argument that the incidence of consumer taxes is almost entirely on the consumer &amp;mdash; there is evidence of *asymmetric incidence* of tax increases and decreases, at least in the short/medium term
 
 ---
 class: middle
 
 &lt;img src="figs/eae0310-9-8.png" alt="" width="85%" /&gt;
 
-They find an incidence of 19% on wages, 60% on profit, 13% on the cost of raw materials, and only 8% was reverted to a reduction in consumer prices [BC19] 
+They find an incidence of 19% on wages, 60% on profit, 13% on the cost of raw materials, and only 8% was passed through as lower consumer prices [BC19] 
 
 ---
 class: middle
 
 &lt;img src="figs/eae0310-4-2.png" alt="" width="90%" /&gt;
 
-In the real world, economic incidence often *depends* on statutory incidence, due to **bounded rationality**: in the US, taxes generally "appear" only in the cash register &amp;mdash; in an experiment, [CLK09] found that compared to appearing on the price tag, the tax "in the cash register" only has 35% **salience**
+In the real world, economic incidence often *depends* on statutory incidence, due to **bounded rationality**: in the US, taxes generally "appear" only in the cash register &amp;mdash; in an experiment, Chetty, Looney, and Kroft [CLK09] found that compared to appearing on the price tag, the tax "in the cash register" has only 35% **salience**
 
 ---
 class: middle
 
 &lt;img src="figs/eae0310-9-14.png" alt="" width="45%" /&gt;&lt;img src="figs/eae0310-9-14b.png" alt="" width="45%" /&gt;
 
-In the same way, at state level, increases in the *excise tax*, which appears on the price tag, are related to drops in beer consumption, but increases in *sales tax*, which does not appear (only in the cash register) much less [CLK09]
+In the same way, at the state level, increases in the *excise tax*, which appears on the price tag, are linked to drops in beer consumption, whereas increases in the *sales tax*, shown only in the cash register, have a much smaller effect [CLK09]
 
 ---
 class: inverse, middle, center
@@ -231,33 +244,33 @@ class: inverse, middle, center
 
 ---
 class: middle
-## Efficiency costs taxation 
+## Efficiency costs of taxation 
 
 So far we have discussed the redistributive effect of taxation: the **incidence** of indirect taxation, which is caused by changes *in the price* of products
 
 The *efficiency cost* of taxation, on the other hand, is measured by the **excess burden** (aka deadweight loss), and it is related to changes *in the quantity* traded
 
-Excess burden comes from the fact that taxes change *relative prices* faced by the economic agents, changing their behavior &amp;mdash; for example, by making consumption more expensive in relation to leisure (non-taxable), it discourages work
+Excess burden comes from taxes changing *relative prices* faced by the economic agents, changing their behavior &amp;mdash; for example, by making consumption more expensive relative to leisure (non-taxable), this discourages work
 
 ---
 class: middle
 ## Equivalent variation
 
-We measure excess burden using the **equivalent variation**, a *money-metric* representation of welfare: how large a loss of income would have to be to have the same effect on the agent's utility as the introduction of the tax
+We measure excess burden using the **equivalent variation**, a *money-metric* representation of welfare: how large a drop in income would have the same effect on the agent's utility as the introduction of the tax
 
-An EV of `\(-100\)` means that introducing the consumption tax on a given good has the same effect for that consumer as taking R$100 from his income (in a lump-sum manner)
+An EV of `\(100\)` means that introducing the consumption tax on a given good has the same effect for that consumer as taking R$100 from their income (in a lump-sum manner)
 
 It is natural that if someone gives R$1 to the government, they will have a welfare loss of (at least) R$1 &amp;mdash; but it will actually be larger than that, because transferring income between economic agents is costly (*leaky bucket*)
 
 ---
 class: middle
-## Lump-sum taxation and deadweight loss
+## Lump-sum taxation and excess burden
 
-This difference between the EV and government revenue is the excess burden: the loss of income equivalent to the loss of welfare (in monetary measure) generated by the tax that is *in excess of the revenue collected*
+This difference between the EV and government revenue is the excess burden: the loss of income equivalent to the loss of welfare (in monetary measure) generated by the tax that is *in excess* of the revenue collected
 
-In this sense, *lump-sum taxation* does not generate deadweight loss, since the EV of removing R$100 reais in a person's income is exactly R$100, by the definition of equivalent variation
+In this sense, *lump-sum taxation* does not generate deadweight loss, since the EV of removing R$100 from a person's income is exactly R$100, by the definition of equivalent variation
 
-While consumption taxes change **relative prices**, and agents respond by "running away" from the tax &amp;mdash; but this has a cost in terms of welfare that does not generate revenue (unlike with a lump-sum transfer)
+By contrast, consumption taxes alter **relative prices**, and agents respond by substituting away from the tax &amp;mdash; imposing a welfare cost that generates no revenue (unlike with a lump-sum transfer)
 
 ---
 class: middle
@@ -267,31 +280,31 @@ The deadweight loss arises from a **decrease in quantity**: the loss of trade su
 
 The definition of excess burden as equivalent variation is useful because it has a clear interpretation: it is how much *excess* loss of income (beyond the government revenue) that would be *equivalent* to the implemented tax
 
-Therefore, a excess burden of 10% means that for each R$ 1 collected, consumers and producers would be willing to pay R$ 1.10 instead if the prices were not distorted (a lump-sum transfer)
+Therefore, an excess burden of 10% means that for each R$1 collected, consumers and producers would be willing to pay up to R$1.10 in a lump-sum transfer instead to avoid the price distortion
 
 ---
 class: middle
 ## Substitution effect and income effect
 
-It is important to always bear in mind that **what generates welfare loss is the substitution effect**:  income effect does not generate deadweight loss
+It is important to always bear in mind that **what generates welfare loss is the substitution effect**: the income effect does not generate deadweight loss
 
-In fact, lump-sum transfers also generate income effect, but with no change in relative prices. The equivalent variation is just the transfer of resources (private sector welfare loss is equal to the revenue)
+In fact, lump-sum transfers also generate an income effect, but with no change in relative prices. The equivalent variation is just the transfer of resources (private sector welfare loss is equal to the revenue)
 
-The deadweight loss comes from **the change of relative prices**: universal transfers do not change the relative price (e.g. between consumption and leisure), and do not generate a **tax wedge**
+The deadweight loss comes from **the change in relative prices**: universal transfers do not change the relative price (e.g. between consumption and leisure), and do not generate a **tax wedge**
 
 ---
 class: middle
 ## Price theory
 
-Let the **expenditure function** `\(e(p,\bar{u})\)` be the minimum income that allows the consumer utility `\(\bar{u}\)` at prices `\(p\)`
+Let the **expenditure function** `\(e(p,\bar{u})\)` be the minimum income that achieves utility `\(\bar{u}\)` at prices `\(p\)`
 
-Then the **equivalent variation** is:
+Then the **equivalent variation**, given `\(\bar{u}_1 = V(p_0 + dt, Y)\)`, is:
 
 `$$EV = e(p_0 + dt, \bar{u}_1) - e(p_0, \bar{u}_1) = Y - e(p_0, \bar{u}_1) &gt; 0$$`
 
-Since the **excess burden** is `\(EB = EV - R(dt)\)`, where `\(R\)` is the government revenue, note that the EB of a lump-sum transfer `\(T\)` is:
+And the **excess burden** is `\(EB = EV - R(dt)\)`, where `\(R\)` is the government revenue &amp;mdash; note that the EB of a lump-sum transfer `\(T\)` is:
 
-`$$EB = EV - R(T) = \left[ Y - e\left(p_0, v(p_0, Y - T)\right) \right] - R(T)$$`
+`$$EB = EV - R(T) = \left[ Y - e\left(p_0, V(p_0, Y - T)\right) \right] - R(T)$$`
 $$ = \left[ Y - (Y - T) \right] - T = T - T = 0$$
 
 ---
@@ -299,14 +312,14 @@ class: middle
 
 &lt;img src="figs/eae0310-10-6.png" alt="" width="90%" /&gt;
 
-What matters for deadweight loss is the substitution effect, so the EB is calculated as the area under the *compensated (Hicksian) demand* &amp;mdash; which can be shown by a simple application of the *Shephard's Lemma* &amp;mdash; also, since the Hicksian demand is always negatively inclined, the EB is always positive
+What matters for deadweight loss is the substitution effect, so the EV is calculated as the area to the left of the **compensated (Hicksian) demand**: the proof is a simple application of *Shephard's Lemma* &amp;mdash; and since the Hicksian demand is always downward-sloping, the EB is always positive
 
 ---
 class: middle
 
-&lt;img src="figs/Gemini_consumer - 7b2.jpg" alt="" width="90%" /&gt;
+&lt;img src="figs/Gemini_consumer-7b2.jpg" alt="" width="90%" /&gt;
 
-The *equivalent variation* moves the budget constraint at original prices to the new indifference curve (it has the "equivalent" effect as the tax change) &amp;mdash; but since the consumer *runs away from the tax* from x to y, the government's revenue is not enough! That is the source of the excess burden
+The *equivalent variation* moves the budget constraint at original prices to the new indifference curve (it has the "equivalent" effect as the tax change) &amp;mdash; but since the consumer *runs away from the tax* from `\(x\)` to `\(y\)`, the government collects less revenue than the consumer's EV (income-equivalent loss)! That is the source of the excess burden
 
 ---
 class: middle
@@ -337,7 +350,7 @@ class: middle
 
 &lt;img src="figs/eae0310-10-1.png" alt="" width="85%" /&gt;
 
-The reduction in quantity traded creates the **Harberger triangle**: a surplus loss area that exceeds government revenue (Saez) 
+The reduction in quantity traded creates the **Harberger triangle**: a loss of surplus that is not captured as government revenue (Saez) 
 
 ---
 class: middle
@@ -345,30 +358,30 @@ class: middle
 
 The **Harberger triangle** is (literally) a triangle, and under the conditions of the supply and demand graph (partial equilibrium, no income effect) we can calculate its area by elementary geometry
 
-`$$\text{EB} = \frac{1}{2} dQ \times dt = \frac{1}{2} S^{\prime}(p) dp \times dt$$`
-Which we use that `\(Q = S(p)\)`, and therefore, `\(dQ = S^{\prime}(p)dp\)`. Multiplying and dividing by `\(pQdt\)` and recalling last class that `\(\frac{dp}{dt} = \frac{\epsilon_D}{\epsilon_S - \epsilon_D}\)`:
+`$$\text{EB} = \frac{1}{2} |dQ| \times dt = - \frac{1}{2} S^{\prime}(p) dp \times dt$$`
+Where we use `\(Q = S(p)\)`, and therefore, `\(dQ = S^{\prime}(p)dp\)`. Multiplying and dividing by `\(p\)`, `\(Q\)`, and `\(dt\)` and recalling that `\(\frac{dp}{dt} = \frac{\epsilon_D}{\epsilon_S - \epsilon_D}\)`:
 
-`$$\text{EB} = \frac{1}{2} \frac{S^{\prime}(p) p}{Q} \frac{Q}{p} \frac{dp}{dt} \times (dt)^2 = \frac{1}{2}\frac{\epsilon_S \epsilon_D}{\epsilon_S - \epsilon_D} \frac{Q}{p} \times (dt)^2$$`
+`$$\text{EB} = -\frac{1}{2} \frac{S^{\prime}(p) p}{Q} \frac{Q}{p} \frac{dp}{dt} \times (dt)^2 = - \frac{1}{2}\frac{\epsilon_S \epsilon_D}{\epsilon_S - \epsilon_D} \frac{Q}{p} \times (dt)^2$$`
 
 ---
 class: middle
 
 &lt;img src="figs/eae0310-10-2.png" alt="" width="65%" /&gt;
 
-Harberger triangle in this example has an area of `\(\frac{1}{2} 10 \times 0,50 = 2,5\)` billion [Gru16]
+The Harberger triangle in this example has an area of `\(\frac{1}{2} 10 \times 0.50 = 2.5\)` billion [Gru16]
 
 ---
 class: middle
 ## The deadweight loss formula
 
-`$$\text{EB} = \frac{1}{2}\frac{\epsilon_S \epsilon_D}{\epsilon_S - \epsilon_D} \frac{Q}{p} \times (dt)^2$$`
-Deadweight loss increases with the absolute value of elasticities `\(\epsilon_S &gt; 0\)` and `\(- \epsilon_D &gt; 0\)` : *it is more efficient to tax inelastic goods*
+`$$\text{EB} = - \frac{1}{2}\frac{\epsilon_S \epsilon_D}{\epsilon_S - \epsilon_D} \frac{Q}{p} \times (dt)^2$$`
+Deadweight loss increases with the absolute value of elasticities `\(\epsilon_S &gt; 0\)` and `\(|\epsilon_D| &gt; 0\)`: *it is more efficient to tax inelastic goods*
 
 
-Deadweight loss increases *quadratically* in tax (*of second-order*) &amp;mdash; the deadweight loss per BRL collected increases with taxation:
+Deadweight loss increases *quadratically* in tax (*second-order*) &amp;mdash; the deadweight loss per real collected increases with taxation:
 
-1. It is better to tax many goods little than fewer goods more;
-2. It is better to finance extraordinary expenses (wars, pandemics) with debt, paid by taxes over a long period of time
+1. It is better to tax many goods at low rates than a few goods at high rates;
+2. It is better to finance extraordinary expenses (wars, pandemics) with debt, paid for by taxes spread over a long period of time
 
 ---
 class: middle
@@ -381,54 +394,127 @@ The more elastic the demand and supply, the greater is the deadweight loss  [Gru
 class: middle
 ## Deadweight loss
 
-As previously mentioned, deadweight loss is of second-order *when there are no distortions in economy* (triangle)
+As previously mentioned, deadweight loss is of second-order *when there are no distortions in the economy* (triangle)
 
 When there are distortions, such as market power, or other taxes (such as initial tax `\(t \neq 0\)`), the deadweight loss becomes a trapezoid &amp;mdash; it is no longer negligible in calculating incidence and other effects
 
-Calculation of welfare effect of deadweight loss taxation dates back to Dupuit in 1844, but the first to empirically estimate its size was Harberger (1954): he estimated the deadweight loss as `\(~3\%\)` of revenue, a very reasonable value given what we know today (see [Hin99])
+Calculating the welfare cost (excess burden) of taxation dates back to Dupuit in 1844, but the first to empirically estimate its size was Harberger (1959): he estimated the deadweight loss as `\(\approx 3\%\)` of revenue, a very reasonable value given what we know today (see [Hin99])
 
 ---
 class: middle
 
 &lt;img src="figs/eae0310-10-4.png" alt="" width="50%" /&gt;
 
-When we increase the rate of an existing tax, the deadweight loss is of *first-order* (trapezoid), and no longer of *second-order* (triangle) &amp;mdash; this is due to pre-existing distortions, and it is also valid for any other market inefficiency, such as monopoly power [Gru16]
+When we increase the rate of an existing tax, the deadweight loss is *first-order* (trapezoid), and no longer *second-order* (triangle) &amp;mdash; this is due to pre-existing distortions, and it is also valid for any other market inefficiency, such as monopoly power [Gru16]
 
 ---
 class: middle
-## Window tax
+## The window tax
 
-[OS15] studies the case of the window tax instituted by King William III in the UK (1696)
+Oates and Schwab [OS15] study the case of the window tax instituted by King William III in the UK (1696)
 
-As it is difficult to assess the value of properties (and it was much more in the past), King William decided to use as *proxy* of wealth the number of windows in the properties (an indicator of *ability to pay*): this would make sense (**tagging**) *if* the number of windows were not changeable &amp;mdash; but it is
+As it is difficult to assess the value of properties (and it was much more in the past), King William decided to use the number of windows in a property as a *proxy* for wealth (an indicator of *ability to pay*): this would make sense (**tagging**) *if* the number of windows were fixed &amp;mdash; but it is not
 
 It was also unfair from the point of view of **horizontal equity**: a house in the country much cheaper than one in the city would certainly have way more windows
 
 ---
 class: middle
-## Window tax
+## Notches
 
 &gt; "In order to reduce the window tax, every window... was built up, and all source of ventilation was thus removed. The smell in this house was overpowering, and offensive to an unbearable extent. There is no evidence that the fever was imported into this house, but it was propagated from it to other parts of town, and 52 inhabitants were killed" Carlisle, 1781, apud [OS15]
 
-Even worse, taxation had **notches**: points at which the average tax rate rises discontinuously, generating even greater distortions: there was no tax up to 9 windows, 6 pounds per window *in total windows* up to 14 windows, etc
+Even worse, taxation had **notches**: points at which the average tax rate rises discontinuously, generating even greater distortions &amp;mdash; there was no tax up to 9 windows, 6 pence per window *on all windows* (not just marginal ones) up to 14 windows, etc.
 
 ---
 class: middle
 
 &lt;img src="figs/eae0310-10-5.png" alt="" width="85%" /&gt;
 
-*Notches* in the tax rate generate anomalous masses just below the change &amp;mdash; here in 9, 14 and 19 windows [Gru16]
+*Notches* in the tax rate generate anomalous masses just below the change &amp;mdash; here at 9, 14, and 19 windows [Gru16]
 
 ---
 class: middle
-## Window tax
+## Excess burden of the window tax
 
-[OS15]  find that the deadweight loss generated by taxation on *households located "in the notch"*  was a terrible 62% of revenue: for every £1 collected by the government, they paid £1.62 lump-sum equivalent in lost utility
+Oates and Schwab [OS15] find that the excess burden of this tax on *households "in the notch"*  was a terrible 62% of revenue: for every £1 collected by the government, they paid £1.62 lump-sum equivalent in lost utility
 
-That is, they would be willing to pay £1,62 lump-sum transfer per £1 collected to end this tax &amp;mdash; in general, the deadweight loss was 13,4% of collections: still 3-4x higher than other types of tax
+That is, they would be willing to pay £1.62 lump-sum transfer per £1 collected to end this tax &amp;mdash; in general, the deadweight loss was 13.4% of collections: still 3&amp;ndash;4x higher than for other taxes
 
-Even with all this, the tax was only withdrawn in 1851, almost 160 years after its establishment, which demonstrates that very inefficient taxes can last for a long time for political reasons
+Even with all this, the tax was only withdrawn in 1851, over 150 years after its establishment, which demonstrates that very inefficient taxes can last for a long time for political reasons
 
+---
+class: inverse, middle, center
+
+# Appendix: brush up on consumer theory
+
+---
+class: middle
+## Marshallian demand
+
+Let `\(u(c_x, c_y)\)` be the utility as below and assume that `\(p_y = 1\)`: then, the budget constraint is `\(Y = p_x c_x + c_y\)` and therefore `\(c_y = Y - p_x c_x\)`
+
+`$$u(c_x, c_y) = \ln c_x + \ln c_y$$`
+
+This gives us the FOC: `$$\frac{1}{c_x} = \frac{p_x}{Y - p_x c_x} \Rightarrow Y - p_x c_x = p_x c_x \Rightarrow x(p_x, Y) \equiv c_x = \frac{Y}{2p_x}$$`
+
+
+
+---
+class: middle
+## Indirect utility and expenditure functions
+
+In the previous slide, `\(x(p_x, Y)\)` is the **Marshallian demand** (from Alfred Marshall, in 1890) for good `\(x\)` &amp;mdash; now, `\(V(p_x, Y)\)` is the **indirect utility function**
+
+`$$V(p_x, Y) = \ln \left( \frac{Y}{2p_x} \right) + \ln \left( \frac{Y}{2} \right) \equiv \bar{u}$$`
+
+`$$\Rightarrow \exp \left\{ \bar{u} \right\} = \left( \frac{Y}{2p_x} \right) \cdot \left( \frac{Y}{2} \right) \Rightarrow Y \equiv e(p_x, \bar{u}) = 2\sqrt{p_x e^{\bar{u}}}$$`
+
+This is the **expenditure function** `\(e(p_x, \bar{u})\)`, which keeps utility constant at `\(\bar{u}\)`
+
+
+---
+class: middle
+## Slutsky Equation
+
+In this case, Marshallian demand is downward-sloping, but it does not always need to be the case! 
+
+If the good is inferior, then an **income effect** `\(- x(p_x, Y) \cdot \partial x(p_x, Y) / \partial Y\)` that is positive can offset the **substitution effect** `\(\partial h(p_x, \bar{u})/\partial p_x\)`
+
+This would generate a upward-sloping demand, according to the Slutsky Equation (from 1915), a case known as a **Giffen good**: `$$\frac{\partial x(p_x, Y)}{\partial p_x} = \frac{\partial h(p_x, \bar{u})}{\partial p_x} - x(p_x, Y) \cdot \frac{\partial x(p_x, Y)}{\partial Y}$$`
+
+
+---
+class: middle
+## Roy's Identity
+
+Note that **Roy's Identity** is valid in this example (phew!) `$$\text{Roy's Identity: }x(p_x, Y) = - \frac{\partial V(p_x, Y) /\partial p_x}{\partial V(p_x, Y) / \partial Y}$$`
+
+`$$\frac{\partial V(p_x, Y)}{\partial p_x} = -\frac{2}{2 p_x} \text{ and } \frac{\partial V(p_x, Y)}{\partial Y} = \frac{2}{Y}$$`
+`$$\therefore x(p_x, Y) = - \frac{\partial_{p_x} V(p_x, Y)}{\partial_Y V(p_x, Y)} = \frac{Y}{2 p_x}$$`
+
+---
+class: middle
+## Shephard's Lemma and compensated demand
+
+**Shephard's Lemma** (1953) says that the **compensated demand** (or Hicksian, by John Hicks in 1939) for a good is the derivative of the expenditure function with respect to the price of that good &amp;mdash; hence,
+
+`$$h(p_x, \bar{u}) = \frac{\partial e(p_x, \bar{u})}{\partial p_x} = \sqrt{\frac{e^{\bar{u}}}{p_x}}$$`
+
+Compensated demand is so named because it represents the consumption of the good `\(x\)` given variations in the good's price that are *compensated* so as to keep utility constant at `\(\bar{u}\)`: what matters are only the relative prices (**substitution effect**), since the income effect is offset in utility
+
+---
+class: middle
+## Back to Slutsky
+
+We can now verify the Slutsky Equation: 
+
+`$$\frac{\partial x(p_x, Y)}{\partial p_x} = - \frac{Y}{2p_x^2}\text{, }\frac{\partial h(p_x, \bar{u})}{\partial p_x} = - \frac{1}{2}\sqrt{\frac{e^{\bar{u}}}{p_x^3}}\text{, and }\frac{\partial x(p_x, Y)}{\partial Y} = \frac{1}{2p_x}$$`
+Therefore:
+
+$$- \frac{1}{2}\sqrt{\frac{e^{\bar{u}}}{p_x^3}} - \frac{Y}{2 p_x}\frac{1}{2p_x} = - \frac{1}{2}\sqrt{\frac{1}{p_x^3} \left( \frac{Y^2}{4p_x} \right)} - \frac{Y}{4 p_x^2} = - \frac{Y}{2 p_x^2} \ \blacksquare $$
+
+
+Note again that here the **Law of Demand** is valid &amp;mdash; while for the compensated demand, it is *always* true that it is downward-sloping
 
 ---
 class:middle
@@ -486,18 +572,6 @@ reform in Greece". In: _The Quarterly Journal of Economics_ 127.1
 &lt;!-- In fact, the incidence on the consumer continues to be `\(\rho\)`, because it is the increase in the price that he pays, `\(dp^c/dt\)` &amp;mdash; but now the incidence on the producer is `\(1\)`: the monopolist loses an amount equal to *all* government revenue [WF13]   --&gt;
 
 &lt;!-- Perhaps, it seems counterintuitive that the greater the market power, the more the incidence is on the producer &amp;mdash;  but note that *the greater the surplus, the more room there is for the tax to fall on this side of the market* --&gt;
-
-&lt;!-- --- --&gt;
-&lt;!-- class: middle --&gt;
-&lt;!-- ## Monopoly incidence --&gt;
-
-&lt;!-- Another important characteristic about incidence in non-competitive markets is that *the pass-through can be greater than one* --&gt;
-
-&lt;!-- In monopoly, see that `\(MR = p + \Delta p \cdot Q = p \left(1 + \frac{\Delta p}{p}Q \right)\)`, we have: --&gt;
-
-&lt;!-- `$$MR = p \left( 1 + \frac{1}{\epsilon_D}\right) = MC \Rightarrow p = \frac{MC + dt}{\left( 1 + \frac{1}{\epsilon_D}\right)}$$` --&gt;
-&lt;!-- The tax can be understood as an increase in marginal cost, which is strengthened by the monopoly **mark-up**: if `\(\epsilon_D = -2\)`, for example, `\(p\)` increases by `\(2dt\)` --&gt;
-
 
 &lt;!-- --- --&gt;
 &lt;!-- class: inverse, middle, center --&gt;
